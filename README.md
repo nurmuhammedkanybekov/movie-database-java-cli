@@ -35,24 +35,25 @@ To visualize the structure, paste the following into a Mermaid-compatible tool s
 ```mermaid
 erDiagram
     Person {
-        VARCHAR name PK
+        VARCHAR name
         VARCHAR nationality
     }
+
     Movie {
-        INT id PK "auto_increment"
+        INT id
         VARCHAR title
         INT length_seconds
-        VARCHAR director_name FK
-    }
-    Movie_Actor {
-        INT movie_id PK FK
-        VARCHAR actor_name PK FK
+        VARCHAR director_name
     }
 
-    Movie ||--o{ Movie_Actor : "has actors"
-    Person ||--o{ Movie_Actor : "is actor"
-    Person ||--o{ Movie : "directs"
-}
+    Movie_Actor {
+        INT movie_id
+        VARCHAR actor_name
+    }
+
+    Person ||--o{ Movie : directs
+    Movie ||--o{ Movie_Actor : has_actors
+    Person ||--o{ Movie_Actor : is_actor
 ````
 
 ## 4\. Build & Run Instructions
