@@ -3,7 +3,7 @@
 
 ## 1. Overview
 
-Nur_MovieTask is a Java console application built to manage a movie database, fulfilling the "NokiaMovieTask" requirements.
+Movie Database Engine is a Java console application built to manage a movie database.
 It provides a simple yet powerful command-line interface (CLI) that allows users to manage movies, directors, and actors.
 
 The application supports:
