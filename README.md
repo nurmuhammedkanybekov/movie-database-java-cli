@@ -1,5 +1,5 @@
 
-# Nur_MovieTask — Project Documentation
+# CLI Movie Database Engine — Project Documentation
 
 ## 1. Overview
 
